@@ -26,6 +26,7 @@ class SimplicityProportionalityTests(unittest.TestCase):
             "proportionate to material risks",
             "reuse accepted evidence where its applicability remains established",
             "Do not weaken tests, assertions, thresholds, or checks",
+            "security, confidentiality, authority, expenditure limits, data integrity and scientific validity",
         ):
             self.assertIn(phrase, implementation)
 
@@ -43,13 +44,12 @@ class SimplicityProportionalityTests(unittest.TestCase):
     def test_progression_applies_simplicity_without_a_new_gate(self):
         progression = (ROOT / "prompts/workflows/autonomous-progression.md").read_text()
         for phrase in (
-            "Reuse previously accepted evidence where it remains applicable",
-            "security, confidentiality, authority, expenditure limits, data integrity and scientific validity",
-            "Do not add workflows, approval gates, infrastructure or qualification programmes",
-            "smallest credible path",
-            "Before completing implementation or bounded remediation",
-            "proportionate to material risks",
-            "do not extend scope after it is satisfied and no material defect remains",
+            "reuse applicable accepted evidence",
+            "smallest safe executable action",
+            "Challenge unnecessary complexity",
+            "check simplicity before completing implementation or bounded remediation",
+            "least-cost sufficient authorised checks and negative paths",
+            "do not extend scope after it is satisfied",
         ):
             self.assertIn(phrase, progression)
 
