@@ -28,7 +28,7 @@ Before declaring completion:
 2. map the result back to every acceptance criterion;
 3. check for scope expansion, generated artefacts, secrets, and unrelated changes; perform a brief simplicity self-check and remove material overengineering within scope;
 4. run all relevant tests, static checks, builds, and required integration/manual validation; keep additional testing and assurance proportionate to material risks and reuse accepted evidence where its applicability remains established;
-5. verify compatibility, migration, rollback, and residual risks;
+5. verify compatibility, migration, rollback, and residual risks; preserve essential security, confidentiality, authority, expenditure limits, data integrity and scientific validity;
 6. leave the candidate in a coherent reviewable state.
 
 Return a concise implementation record: outcome delivered, principal changes, acceptance-criterion coverage, validation and results, justified plan deviations, and remaining limitations.
