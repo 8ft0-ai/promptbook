@@ -19,7 +19,9 @@ First decide whether the task is sufficiently shaped. If a material product, arc
 
 If the work is materially security-, authority-, identity-, recovery/ambiguity-, irreversible-effect-, or migration/cutover-sensitive **and** the intended architecture candidate will make a strong closed-world / architecture-closed / closure-ready completeness claim, treat a current independently derived [Architecture closure analysis](../workflows/architecture-closure-analysis.md) artefact as a pre-authoring dependency. Plan the sequence as governing sources → frozen closure snapshot → genuinely fresh closure review → approved closure snapshot → separately authorised candidate projection → validation/readiness as applicable → genuinely fresh candidate review; do not plan to infer the completeness universe from candidate prose or to treat author-side closure readiness as candidate-authoring eligibility. Ordinary exploratory, explicitly incomplete or bounded local design remains proportionate and must not be forced through this gate solely because it is architectural or security-adjacent.
 
-Otherwise produce the smallest sufficient implementation plan covering:
+Otherwise select the smallest credible path to the objective. Challenge unnecessary components, dependencies and abstractions; prefer reuse, removal or a simpler design before adding complexity. Justify additional complexity and safeguards against concrete material risks, and make the depth of planning and validation proportionate to those risks.
+
+Produce the smallest sufficient implementation plan covering:
 - intended outcome, scope, and non-goals;
 - repository evidence and constraints that shape the design;
 - principal implementation decisions and affected components/files;
