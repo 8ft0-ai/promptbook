@@ -14,6 +14,12 @@ A prompt should not imply that access equals permission. Separate what the assis
 
 Prefer the smallest coherent change that satisfies the intended outcome. Avoid opportunistic refactoring, speculative abstractions, new infrastructure, or adjacent work that is not needed for the task.
 
+## Measure efficiency; use resource ceilings as circuit breakers
+
+Allow legitimate engineering work to complete. Use the full supported model context, reasoning and response capacity by default; do not impose artificially low token, request or execution-time limits to force efficiency. Measure actual consumption and elapsed time instead.
+
+Where a configurable emergency ceiling is needed, give legitimate runs generous headroom and justify it from observed runaway or stalled behaviour, documented technical constraints or authorised financial exposure. Distinguish circuit-breaker activation from task failure. Do not silently retry, relax isolation or exceed owner-authorised expenditure. Provider and platform hard limits, security controls and explicitly authorised experimental constraints remain binding. If a constrained-resource experiment deliberately measures performance within a smaller budget, declare that condition before execution and report it separately; do not assume it is an unrestricted capability comparison.
+
 ## Fail closed where evidence matters
 
 When a material fact, identity, permission, or decision cannot be established, preserve the uncertainty. A blocked or incomplete result is better than a confident result manufactured from missing evidence.

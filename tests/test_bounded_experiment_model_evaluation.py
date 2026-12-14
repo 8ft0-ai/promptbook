@@ -41,6 +41,22 @@ class BoundedExperimentModelEvaluationTests(unittest.TestCase):
             with self.subTest(phrase=phrase):
                 self.assertIn(phrase, self.evaluation)
 
+    def test_resource_ceilings_are_circuit_breakers_not_efficiency_targets(self):
+        principles = (ROOT / "guides/design-principles.md").read_text().lower()
+        self.assertIn("measure efficiency; use resource ceilings as circuit breakers", principles)
+        self.assertIn("guides/design-principles.md#measure-efficiency-use-resource-ceilings-as-circuit-breakers", ROUTER)
+        for phrase in ("full supported model context", "generous headroom",
+                       "owner-authorised expenditure", "explicitly authorised experimental constraints"):
+            self.assertIn(phrase, principles)
+        for phrase in ("emergency circuit breakers", "generous headroom",
+                       "explicitly authorised experimental budgets"):
+            self.assertIn(phrase, self.experiment)
+        for phrase in ("full supported model context", "emergency circuit breakers",
+                       "potential confounds", "separately from engineering failure",
+                       "measure natural resource use", "predeclared and reported separately",
+                       "owner-authorised expenditure"):
+            self.assertIn(phrase, self.evaluation)
+
     def test_no_silent_permissions_or_independent_review(self):
         for contract in (self.experiment, self.evaluation):
             for phrase in ("authority", "review", "deploy"):
