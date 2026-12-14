@@ -75,6 +75,10 @@ Target-only invocation is valid only while reconstruction is unambiguous. If mul
 For a `/go` lifecycle map see [`/go` lifecycle](../../guides/go-lifecycle.md). This router is canonical.
 
 
+## Resource limits
+
+Apply [Measure efficiency; use resource ceilings as circuit breakers](../../guides/design-principles.md#measure-efficiency-use-resource-ceilings-as-circuit-breakers) when configuring or evaluating agent execution. Do not introduce arbitrary resource targets as execution constraints; preserve technical limits, explicit experimental constraints and spending authority.
+
 ## Continuation policy
 
 Continuation mode is a preference layer owned by this router. Apply it only after all hard governance constraints have been satisfied. A specialised workflow's local output, disposition, implementation record, remediation record, or other workflow record is not permission to end a routed objective in an unexplained intermediate state.
