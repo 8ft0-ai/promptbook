@@ -41,6 +41,17 @@ class SimplicityProportionalityTests(unittest.TestCase):
         ):
             self.assertIn(phrase, review)
 
+    def test_progression_prefers_qualified_routes_and_deterministic_checks(self):
+        progression = (ROOT / "prompts/workflows/autonomous-progression.md").read_text()
+        for phrase in (
+            "reuse applicable accepted evidence and relevant curated procedures",
+            "lowest sufficient qualified model, reasoning effort and harness",
+            "escalate for complexity, risk or inadequate progress",
+            "Run existing deterministic checks for machine-checkable criteria before discretionary AI review",
+            "preserve required independent review",
+        ):
+            self.assertIn(phrase, progression)
+
     def test_progression_applies_simplicity_without_a_new_gate(self):
         progression = (ROOT / "prompts/workflows/autonomous-progression.md").read_text()
         for phrase in (
