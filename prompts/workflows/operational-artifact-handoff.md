@@ -25,6 +25,8 @@ artifact + invocation + bounded evidence
 
 The artifact must start from a clean process and be self-contained for its stated operation. It must declare read-only versus potentially mutating behaviour; state material prerequisites; reject absent, stale, ambiguous, or inherited inputs rather than silently substituting them; bind immutable source/target identity when decision-critical; fail closed before consequential work when authority, identity, prerequisite, or integrity checks fail; and make target/working-directory handling explicit rather than assuming that the artifact's staging directory is the target repository or workspace.
 
+When hand-off failure poses material risk, rehearse the exact reviewed operator entry point with safe synthetic inputs, representative transport, mounts, receipts and negative paths; verify safe partial-effect handling without live effects.
+
 Artifact delivery changes the hand-off mechanism, not authority. Generating, downloading, staging, verifying, or possessing an artifact does not grant mutation, merge, release, deployment, credential, production, destructive-action, or other execution authority that is not already present. A read-only task must remain read-only. A separately authorised mutation must still fail closed when its target, authority, identity, prerequisite, or other guard is not satisfied.
 
 Preserve operating-system and client security protections. Do not routinely disable download quarantine, reputation checks, execution-policy controls, or equivalent protections merely to make the artifact easier to run.

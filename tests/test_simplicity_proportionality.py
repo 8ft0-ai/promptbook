@@ -45,6 +45,8 @@ class SimplicityProportionalityTests(unittest.TestCase):
         progression = (ROOT / "prompts/workflows/autonomous-progression.md").read_text()
         for phrase in (
             "reuse applicable accepted evidence and relevant curated procedures",
+            "Retrieve canonical accepted premises/implementations",
+            "check applicability and material invalidation before revalidation or owner questions",
             "lowest sufficient qualified model, reasoning effort and harness",
             "escalate for complexity, risk or inadequate progress",
             "Run existing deterministic checks for machine-checkable criteria before discretionary AI review",
