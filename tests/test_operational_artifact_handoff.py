@@ -64,6 +64,12 @@ class OperationalArtifactHandoffTests(unittest.TestCase):
                 "a separately authorised mutation must still fail closed",
                 "authority guard",
             ),
+            "material-risk exact operator rehearsal": (
+                "when hand-off failure poses material risk",
+                "rehearse the exact reviewed operator entry point with safe synthetic inputs",
+                "representative transport, mounts, receipts and negative paths",
+                "verify safe partial-effect handling without live effects",
+            ),
             "bounded evidence hand-back": (
                 "bounded continuation evidence",
                 "result",
